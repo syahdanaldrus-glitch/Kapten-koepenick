@@ -1,0 +1,1070 @@
+{
+ "voice_end": 63.46,
+ "video_end": 63.81,
+ "engine": "user_recording",
+ "voice": "user (q.mp3)",
+ "lang": "id",
+ "speed_factor": 1.264,
+ "words_per_minute": 176,
+ "note": "Timing kata dihitung dari jeda rekaman dan jumlah suku kata (Whisper tidak bisa diunduh di VM ini). Akurasi sekitar 0,1 sampai 0,2 detik di dalam frasa, tepat di batas jeda.",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Tahun 1906, seorang tukang sepatu miskin merampok balai kota, dibantu sepuluh tentara sungguhan.",
+   "words": [
+    {
+     "w": "Tahun",
+     "s": 0.024,
+     "e": 0.206
+    },
+    {
+     "w": "1906",
+     "s": 0.206,
+     "e": 0.843
+    },
+    {
+     "w": "seorang",
+     "s": 0.843,
+     "e": 1.025
+    },
+    {
+     "w": "tukang",
+     "s": 1.025,
+     "e": 1.207
+    },
+    {
+     "w": "sepatu",
+     "s": 1.207,
+     "e": 1.48
+    },
+    {
+     "w": "miskin",
+     "s": 1.48,
+     "e": 1.662
+    },
+    {
+     "w": "merampok",
+     "s": 1.662,
+     "e": 1.935
+    },
+    {
+     "w": "balai",
+     "s": 1.935,
+     "e": 2.117
+    },
+    {
+     "w": "kota",
+     "s": 2.117,
+     "e": 2.299
+    },
+    {
+     "w": "dibantu",
+     "s": 2.441,
+     "e": 2.834
+    },
+    {
+     "w": "sepuluh",
+     "s": 2.834,
+     "e": 3.226
+    },
+    {
+     "w": "tentara",
+     "s": 3.226,
+     "e": 3.619
+    },
+    {
+     "w": "sungguhan",
+     "s": 3.619,
+     "e": 4.011
+    }
+   ],
+   "start": 0.024,
+   "end": 4.011
+  },
+  {
+   "i": 1,
+   "text": "Begini, namanya Wilhelm Voigt. Ia baru keluar penjara, dan tidak bisa mendapatkan paspor.",
+   "words": [
+    {
+     "w": "Begini",
+     "s": 4.249,
+     "e": 4.506
+    },
+    {
+     "w": "namanya",
+     "s": 4.648,
+     "e": 5.26
+    },
+    {
+     "w": "Wilhelm",
+     "s": 5.26,
+     "e": 5.667
+    },
+    {
+     "w": "Voigt",
+     "s": 5.667,
+     "e": 5.871
+    },
+    {
+     "w": "Ia",
+     "s": 6.109,
+     "e": 6.225
+    },
+    {
+     "w": "baru",
+     "s": 6.225,
+     "e": 6.458
+    },
+    {
+     "w": "keluar",
+     "s": 6.458,
+     "e": 6.69
+    },
+    {
+     "w": "penjara",
+     "s": 6.69,
+     "e": 7.039
+    },
+    {
+     "w": "dan",
+     "s": 7.182,
+     "e": 7.305
+    },
+    {
+     "w": "tidak",
+     "s": 7.305,
+     "e": 7.552
+    },
+    {
+     "w": "bisa",
+     "s": 7.552,
+     "e": 7.799
+    },
+    {
+     "w": "mendapatkan",
+     "s": 7.799,
+     "e": 8.292
+    },
+    {
+     "w": "paspor",
+     "s": 8.292,
+     "e": 8.539
+    }
+   ],
+   "start": 4.249,
+   "end": 8.539
+  },
+  {
+   "i": 2,
+   "text": "Jadi ia membeli seragam kapten bekas, sepotong demi sepotong.",
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 8.776,
+     "e": 9.085
+    },
+    {
+     "w": "ia",
+     "s": 9.085,
+     "e": 9.239
+    },
+    {
+     "w": "membeli",
+     "s": 9.239,
+     "e": 9.702
+    },
+    {
+     "w": "seragam",
+     "s": 9.702,
+     "e": 10.165
+    },
+    {
+     "w": "kapten",
+     "s": 10.165,
+     "e": 10.474
+    },
+    {
+     "w": "bekas",
+     "s": 10.474,
+     "e": 10.782
+    },
+    {
+     "w": "sepotong",
+     "s": 10.782,
+     "e": 11.245
+    },
+    {
+     "w": "demi",
+     "s": 11.245,
+     "e": 11.554
+    },
+    {
+     "w": "sepotong",
+     "s": 11.554,
+     "e": 12.017
+    }
+   ],
+   "start": 8.776,
+   "end": 12.017
+  },
+  {
+   "i": 3,
+   "text": "Lalu ia memakainya dan berdiri di depan barak tentara.",
+   "words": [
+    {
+     "w": "Lalu",
+     "s": 12.254,
+     "e": 12.519
+    },
+    {
+     "w": "ia",
+     "s": 12.519,
+     "e": 12.652
+    },
+    {
+     "w": "memakainya",
+     "s": 12.652,
+     "e": 13.183
+    },
+    {
+     "w": "dan",
+     "s": 13.183,
+     "e": 13.316
+    },
+    {
+     "w": "berdiri",
+     "s": 13.316,
+     "e": 13.714
+    },
+    {
+     "w": "di",
+     "s": 13.714,
+     "e": 13.846
+    },
+    {
+     "w": "depan",
+     "s": 13.846,
+     "e": 14.112
+    },
+    {
+     "w": "barak",
+     "s": 14.112,
+     "e": 14.377
+    },
+    {
+     "w": "tentara",
+     "s": 14.377,
+     "e": 14.775
+    }
+   ],
+   "start": 12.254,
+   "end": 14.775
+  },
+  {
+   "i": 4,
+   "text": "Empat prajurit lewat. Ia membentak satu perintah, dan mereka mengikutinya.",
+   "words": [
+    {
+     "w": "Empat",
+     "s": 15.013,
+     "e": 15.266
+    },
+    {
+     "w": "prajurit",
+     "s": 15.266,
+     "e": 15.645
+    },
+    {
+     "w": "lewat",
+     "s": 15.645,
+     "e": 15.898
+    },
+    {
+     "w": "Ia",
+     "s": 16.135,
+     "e": 16.287
+    },
+    {
+     "w": "membentak",
+     "s": 16.287,
+     "e": 16.744
+    },
+    {
+     "w": "satu",
+     "s": 16.744,
+     "e": 17.049
+    },
+    {
+     "w": "perintah",
+     "s": 17.049,
+     "e": 17.506
+    },
+    {
+     "w": "dan",
+     "s": 17.648,
+     "e": 17.76
+    },
+    {
+     "w": "mereka",
+     "s": 17.76,
+     "e": 18.097
+    },
+    {
+     "w": "mengikutinya",
+     "s": 18.097,
+     "e": 18.658
+    }
+   ],
+   "start": 15.013,
+   "end": 18.658
+  },
+  {
+   "i": 5,
+   "text": "Di lapangan tembak, ia menambah enam prajurit lagi. Lalu semuanya naik kereta ke Köpenick.",
+   "words": [
+    {
+     "w": "Di",
+     "s": 18.896,
+     "e": 19.001
+    },
+    {
+     "w": "lapangan",
+     "s": 19.001,
+     "e": 19.318
+    },
+    {
+     "w": "tembak",
+     "s": 19.318,
+     "e": 19.529
+    },
+    {
+     "w": "ia",
+     "s": 19.671,
+     "e": 19.805
+    },
+    {
+     "w": "menambah",
+     "s": 19.805,
+     "e": 20.205
+    },
+    {
+     "w": "enam",
+     "s": 20.205,
+     "e": 20.471
+    },
+    {
+     "w": "prajurit",
+     "s": 20.471,
+     "e": 20.871
+    },
+    {
+     "w": "lagi",
+     "s": 20.871,
+     "e": 21.137
+    },
+    {
+     "w": "Lalu",
+     "s": 21.375,
+     "e": 21.655
+    },
+    {
+     "w": "semuanya",
+     "s": 21.655,
+     "e": 22.076
+    },
+    {
+     "w": "naik",
+     "s": 22.076,
+     "e": 22.217
+    },
+    {
+     "w": "kereta",
+     "s": 22.217,
+     "e": 22.638
+    },
+    {
+     "w": "ke",
+     "s": 22.638,
+     "e": 22.778
+    },
+    {
+     "w": "Köpenick",
+     "s": 22.778,
+     "e": 23.199
+    }
+   ],
+   "start": 18.896,
+   "end": 23.199
+  },
+  {
+   "i": 6,
+   "text": "Di sana ia memasuki balai kota, memasang penjaga di setiap pintu, dan menangkap wali kota.",
+   "words": [
+    {
+     "w": "Di",
+     "s": 23.436,
+     "e": 23.555
+    },
+    {
+     "w": "sana",
+     "s": 23.555,
+     "e": 23.794
+    },
+    {
+     "w": "ia",
+     "s": 23.794,
+     "e": 23.913
+    },
+    {
+     "w": "memasuki",
+     "s": 23.913,
+     "e": 24.39
+    },
+    {
+     "w": "balai",
+     "s": 24.39,
+     "e": 24.628
+    },
+    {
+     "w": "kota",
+     "s": 24.628,
+     "e": 24.867
+    },
+    {
+     "w": "memasang",
+     "s": 25.009,
+     "e": 25.444
+    },
+    {
+     "w": "penjaga",
+     "s": 25.444,
+     "e": 25.878
+    },
+    {
+     "w": "di",
+     "s": 25.878,
+     "e": 26.023
+    },
+    {
+     "w": "setiap",
+     "s": 26.023,
+     "e": 26.312
+    },
+    {
+     "w": "pintu",
+     "s": 26.312,
+     "e": 26.602
+    },
+    {
+     "w": "dan",
+     "s": 26.744,
+     "e": 26.907
+    },
+    {
+     "w": "menangkap",
+     "s": 26.907,
+     "e": 27.394
+    },
+    {
+     "w": "wali",
+     "s": 27.394,
+     "e": 27.719
+    },
+    {
+     "w": "kota",
+     "s": 27.719,
+     "e": 28.044
+    }
+   ],
+   "start": 23.436,
+   "end": 28.044
+  },
+  {
+   "i": 7,
+   "text": "Mana surat perintah penangkapannya?",
+   "words": [
+    {
+     "w": "Mana",
+     "s": 28.282,
+     "e": 28.509
+    },
+    {
+     "w": "surat",
+     "s": 28.509,
+     "e": 28.736
+    },
+    {
+     "w": "perintah",
+     "s": 28.736,
+     "e": 29.077
+    },
+    {
+     "w": "penangkapannya",
+     "s": 29.077,
+     "e": 29.645
+    }
+   ],
+   "start": 28.282,
+   "end": 29.645
+  },
+  {
+   "i": 8,
+   "text": "Voigt menunjuk para prajuritnya. Itulah surat perintahnya.",
+   "words": [
+    {
+     "w": "Voigt",
+     "s": 29.883,
+     "e": 30.026
+    },
+    {
+     "w": "menunjuk",
+     "s": 30.026,
+     "e": 30.457
+    },
+    {
+     "w": "para",
+     "s": 30.457,
+     "e": 30.744
+    },
+    {
+     "w": "prajuritnya",
+     "s": 30.744,
+     "e": 31.318
+    },
+    {
+     "w": "Itulah",
+     "s": 31.555,
+     "e": 31.935
+    },
+    {
+     "w": "surat",
+     "s": 31.935,
+     "e": 32.188
+    },
+    {
+     "w": "perintahnya",
+     "s": 32.188,
+     "e": 32.694
+    }
+   ],
+   "start": 29.883,
+   "end": 32.694
+  },
+  {
+   "i": 9,
+   "text": "Ia mengambil lebih dari tiga ribu mark dari peti uang, dan menandatangani tanda terima dengan nama sipir penjaranya.",
+   "words": [
+    {
+     "w": "Ia",
+     "s": 32.931,
+     "e": 33.067
+    },
+    {
+     "w": "mengambil",
+     "s": 33.067,
+     "e": 33.474
+    },
+    {
+     "w": "lebih",
+     "s": 33.474,
+     "e": 33.746
+    },
+    {
+     "w": "dari",
+     "s": 33.746,
+     "e": 34.017
+    },
+    {
+     "w": "tiga",
+     "s": 34.017,
+     "e": 34.289
+    },
+    {
+     "w": "ribu",
+     "s": 34.289,
+     "e": 34.561
+    },
+    {
+     "w": "mark",
+     "s": 34.561,
+     "e": 34.696
+    },
+    {
+     "w": "dari",
+     "s": 34.696,
+     "e": 34.968
+    },
+    {
+     "w": "peti",
+     "s": 34.968,
+     "e": 35.239
+    },
+    {
+     "w": "uang",
+     "s": 35.239,
+     "e": 35.375
+    },
+    {
+     "w": "dan",
+     "s": 35.518,
+     "e": 35.645
+    },
+    {
+     "w": "menandatangani",
+     "s": 35.645,
+     "e": 36.409
+    },
+    {
+     "w": "tanda",
+     "s": 36.409,
+     "e": 36.664
+    },
+    {
+     "w": "terima",
+     "s": 36.664,
+     "e": 37.046
+    },
+    {
+     "w": "dengan",
+     "s": 37.046,
+     "e": 37.301
+    },
+    {
+     "w": "nama",
+     "s": 37.301,
+     "e": 37.556
+    },
+    {
+     "w": "sipir",
+     "s": 37.556,
+     "e": 37.81
+    },
+    {
+     "w": "penjaranya",
+     "s": 37.81,
+     "e": 38.32
+    }
+   ],
+   "start": 32.931,
+   "end": 38.32
+  },
+  {
+   "i": 10,
+   "text": "Wali kota dikirim ke Berlin. Para prajurit disuruh tetap berjaga, dan Voigt pergi begitu saja.",
+   "words": [
+    {
+     "w": "Wali",
+     "s": 38.557,
+     "e": 38.808
+    },
+    {
+     "w": "kota",
+     "s": 38.808,
+     "e": 39.058
+    },
+    {
+     "w": "dikirim",
+     "s": 39.058,
+     "e": 39.434
+    },
+    {
+     "w": "ke",
+     "s": 39.434,
+     "e": 39.559
+    },
+    {
+     "w": "Berlin",
+     "s": 39.559,
+     "e": 39.809
+    },
+    {
+     "w": "Para",
+     "s": 40.047,
+     "e": 40.296
+    },
+    {
+     "w": "prajurit",
+     "s": 40.296,
+     "e": 40.669
+    },
+    {
+     "w": "disuruh",
+     "s": 40.669,
+     "e": 41.043
+    },
+    {
+     "w": "tetap",
+     "s": 41.043,
+     "e": 41.292
+    },
+    {
+     "w": "berjaga",
+     "s": 41.292,
+     "e": 41.665
+    },
+    {
+     "w": "dan",
+     "s": 41.808,
+     "e": 42.004
+    },
+    {
+     "w": "Voigt",
+     "s": 42.004,
+     "e": 42.201
+    },
+    {
+     "w": "pergi",
+     "s": 42.312,
+     "e": 42.551
+    },
+    {
+     "w": "begitu",
+     "s": 42.551,
+     "e": 42.91
+    },
+    {
+     "w": "saja",
+     "s": 42.91,
+     "e": 43.149
+    }
+   ],
+   "start": 38.557,
+   "end": 43.149
+  },
+  {
+   "i": 11,
+   "text": "Dan kantor paspor ternyata ada di ujung lain kota.",
+   "words": [
+    {
+     "w": "Dan",
+     "s": 43.387,
+     "e": 43.552
+    },
+    {
+     "w": "kantor",
+     "s": 43.552,
+     "e": 43.882
+    },
+    {
+     "w": "paspor",
+     "s": 43.882,
+     "e": 44.212
+    },
+    {
+     "w": "ternyata",
+     "s": 44.212,
+     "e": 44.706
+    },
+    {
+     "w": "ada",
+     "s": 44.706,
+     "e": 45.036
+    },
+    {
+     "w": "di",
+     "s": 45.036,
+     "e": 45.201
+    },
+    {
+     "w": "ujung",
+     "s": 45.201,
+     "e": 45.531
+    },
+    {
+     "w": "lain",
+     "s": 45.531,
+     "e": 45.696
+    },
+    {
+     "w": "kota",
+     "s": 45.696,
+     "e": 46.026
+    }
+   ],
+   "start": 43.387,
+   "end": 46.026
+  },
+  {
+   "i": 12,
+   "text": "Sepuluh hari kemudian ia tertangkap. Tapi kisahnya menyebar ke seluruh dunia, dan Kaisar konon tertawa.",
+   "words": [
+    {
+     "w": "Sepuluh",
+     "s": 46.263,
+     "e": 46.662
+    },
+    {
+     "w": "hari",
+     "s": 46.662,
+     "e": 46.928
+    },
+    {
+     "w": "kemudian",
+     "s": 46.928,
+     "e": 47.327
+    },
+    {
+     "w": "ia",
+     "s": 47.327,
+     "e": 47.46
+    },
+    {
+     "w": "tertangkap",
+     "s": 47.46,
+     "e": 47.859
+    },
+    {
+     "w": "Tapi",
+     "s": 48.096,
+     "e": 48.363
+    },
+    {
+     "w": "kisahnya",
+     "s": 48.363,
+     "e": 48.763
+    },
+    {
+     "w": "menyebar",
+     "s": 48.763,
+     "e": 49.163
+    },
+    {
+     "w": "ke",
+     "s": 49.163,
+     "e": 49.296
+    },
+    {
+     "w": "seluruh",
+     "s": 49.296,
+     "e": 49.696
+    },
+    {
+     "w": "dunia",
+     "s": 49.696,
+     "e": 49.963
+    },
+    {
+     "w": "dan",
+     "s": 50.105,
+     "e": 50.318
+    },
+    {
+     "w": "Kaisar",
+     "s": 50.318,
+     "e": 50.742
+    },
+    {
+     "w": "konon",
+     "s": 50.742,
+     "e": 51.167
+    },
+    {
+     "w": "tertawa",
+     "s": 51.167,
+     "e": 51.804
+    }
+   ],
+   "start": 46.263,
+   "end": 51.804
+  },
+  {
+   "i": 13,
+   "text": "Tidak ada yang bertanya siapa dia. Di Prusia, seragam kapten sudah cukup sebagai bukti.",
+   "words": [
+    {
+     "w": "Tidak",
+     "s": 52.041,
+     "e": 52.294
+    },
+    {
+     "w": "ada",
+     "s": 52.294,
+     "e": 52.546
+    },
+    {
+     "w": "yang",
+     "s": 52.546,
+     "e": 52.672
+    },
+    {
+     "w": "bertanya",
+     "s": 52.672,
+     "e": 53.051
+    },
+    {
+     "w": "siapa",
+     "s": 53.051,
+     "e": 53.304
+    },
+    {
+     "w": "dia",
+     "s": 53.304,
+     "e": 53.43
+    },
+    {
+     "w": "Di",
+     "s": 53.667,
+     "e": 53.852
+    },
+    {
+     "w": "Prusia",
+     "s": 53.852,
+     "e": 54.221
+    },
+    {
+     "w": "seragam",
+     "s": 54.363,
+     "e": 54.75
+    },
+    {
+     "w": "kapten",
+     "s": 54.75,
+     "e": 55.007
+    },
+    {
+     "w": "sudah",
+     "s": 55.007,
+     "e": 55.265
+    },
+    {
+     "w": "cukup",
+     "s": 55.265,
+     "e": 55.523
+    },
+    {
+     "w": "sebagai",
+     "s": 55.523,
+     "e": 55.909
+    },
+    {
+     "w": "bukti",
+     "s": 55.909,
+     "e": 56.167
+    }
+   ],
+   "start": 52.041,
+   "end": 56.167
+  },
+  {
+   "i": 14,
+   "text": "Ia dibebaskan lebih awal, dan sering berfoto memakai seragam itu.",
+   "words": [
+    {
+     "w": "Ia",
+     "s": 56.404,
+     "e": 56.543
+    },
+    {
+     "w": "dibebaskan",
+     "s": 56.543,
+     "e": 57.096
+    },
+    {
+     "w": "lebih",
+     "s": 57.096,
+     "e": 57.373
+    },
+    {
+     "w": "awal",
+     "s": 57.373,
+     "e": 57.65
+    },
+    {
+     "w": "dan",
+     "s": 57.792,
+     "e": 57.912
+    },
+    {
+     "w": "sering",
+     "s": 57.912,
+     "e": 58.151
+    },
+    {
+     "w": "berfoto",
+     "s": 58.151,
+     "e": 58.509
+    },
+    {
+     "w": "memakai",
+     "s": 58.509,
+     "e": 58.868
+    },
+    {
+     "w": "seragam",
+     "s": 58.868,
+     "e": 59.226
+    },
+    {
+     "w": "itu",
+     "s": 59.226,
+     "e": 59.465
+    }
+   ],
+   "start": 56.404,
+   "end": 59.465
+  },
+  {
+   "i": 15,
+   "text": "Dan sekarang, patung perunggunya berdiri menjaga balai kota yang ia rampok.",
+   "words": [
+    {
+     "w": "Dan",
+     "s": 59.702,
+     "e": 59.856
+    },
+    {
+     "w": "sekarang",
+     "s": 59.856,
+     "e": 60.316
+    },
+    {
+     "w": "patung",
+     "s": 60.458,
+     "e": 60.759
+    },
+    {
+     "w": "perunggunya",
+     "s": 60.759,
+     "e": 61.359
+    },
+    {
+     "w": "berdiri",
+     "s": 61.359,
+     "e": 61.809
+    },
+    {
+     "w": "menjaga",
+     "s": 61.809,
+     "e": 62.26
+    },
+    {
+     "w": "balai",
+     "s": 62.26,
+     "e": 62.56
+    },
+    {
+     "w": "kota",
+     "s": 62.56,
+     "e": 62.86
+    },
+    {
+     "w": "yang",
+     "s": 62.86,
+     "e": 63.01
+    },
+    {
+     "w": "ia",
+     "s": 63.01,
+     "e": 63.16
+    },
+    {
+     "w": "rampok",
+     "s": 63.16,
+     "e": 63.46
+    }
+   ],
+   "start": 59.702,
+   "end": 63.46
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+[
+ {
+  "text": "Tahun 1906,",
+  "s": 0.024,
+  "e": 0.843
+ },
+ {
+  "text": "seorang tukang sepatu",
+  "s": 0.843,
+  "e": 1.48
+ },
+ {
+  "text": "miskin merampok balai",
+  "s": 1.48,
+  "e": 2.117
+ },
+ {
+  "text": "kota,",
+  "s": 2.117,
+  "e": 2.441
+ },
+ {
+  "text": "dibantu sepuluh tentara",
+  "s": 2.441,
+  "e": 3.619
+ },
+ {
+  "text": "sungguhan.",
+  "s": 3.619,
+  "e": 4.249
+ },
+ {
+  "text": "Begini,",
+  "s": 4.249,
+  "e": 4.648
+ },
+ {
+  "text": "namanya Wilhelm Voigt.",
+  "s": 4.648,
+  "e": 6.109
+ },
+ {
+  "text": "Ia baru keluar",
+  "s": 6.109,
+  "e": 6.69
+ },
+ {
+  "text": "penjara,",
+  "s": 6.69,
+  "e": 7.182
+ },
+ {
+  "text": "dan tidak bisa",
+  "s": 7.182,
+  "e": 7.799
+ },
+ {
+  "text": "mendapatkan paspor.",
+  "s": 7.799,
+  "e": 8.776
+ },
+ {
+  "text": "Jadi ia membeli",
+  "s": 8.776,
+  "e": 9.702
+ },
+ {
+  "text": "seragam kapten bekas,",
+  "s": 9.702,
+  "e": 10.782
+ },
+ {
+  "text": "sepotong demi sepotong.",
+  "s": 10.782,
+  "e": 12.254
+ },
+ {
+  "text": "Lalu ia memakainya",
+  "s": 12.254,
+  "e": 13.183
+ },
+ {
+  "text": "dan berdiri di",
+  "s": 13.183,
+  "e": 13.846
+ },
+ {
+  "text": "depan barak tentara.",
+  "s": 13.846,
+  "e": 15.013
+ },
+ {
+  "text": "Empat prajurit lewat.",
+  "s": 15.013,
+  "e": 16.135
+ },
+ {
+  "text": "Ia membentak satu",
+  "s": 16.135,
+  "e": 17.049
+ },
+ {
+  "text": "perintah,",
+  "s": 17.049,
+  "e": 17.648
+ },
+ {
+  "text": "dan mereka mengikutinya.",
+  "s": 17.648,
+  "e": 18.896
+ },
+ {
+  "text": "Di lapangan tembak,",
+  "s": 18.896,
+  "e": 19.671
+ },
+ {
+  "text": "ia menambah enam",
+  "s": 19.671,
+  "e": 20.471
+ },
+ {
+  "text": "prajurit lagi.",
+  "s": 20.471,
+  "e": 21.375
+ },
+ {
+  "text": "Lalu semuanya naik",
+  "s": 21.375,
+  "e": 22.217
+ },
+ {
+  "text": "kereta ke Köpenick.",
+  "s": 22.217,
+  "e": 23.436
+ },
+ {
+  "text": "Di sana ia",
+  "s": 23.436,
+  "e": 23.913
+ },
+ {
+  "text": "memasuki balai kota,",
+  "s": 23.913,
+  "e": 25.009
+ },
+ {
+  "text": "memasang penjaga di",
+  "s": 25.009,
+  "e": 26.023
+ },
+ {
+  "text": "setiap pintu,",
+  "s": 26.023,
+  "e": 26.744
+ },
+ {
+  "text": "dan menangkap wali",
+  "s": 26.744,
+  "e": 27.719
+ },
+ {
+  "text": "kota.",
+  "s": 27.719,
+  "e": 28.282
+ },
+ {
+  "text": "Mana surat perintah",
+  "s": 28.282,
+  "e": 29.077
+ },
+ {
+  "text": "penangkapannya?",
+  "s": 29.077,
+  "e": 29.883
+ },
+ {
+  "text": "Voigt menunjuk para",
+  "s": 29.883,
+  "e": 30.744
+ },
+ {
+  "text": "prajuritnya.",
+  "s": 30.744,
+  "e": 31.555
+ },
+ {
+  "text": "Itulah surat perintahnya.",
+  "s": 31.555,
+  "e": 32.931
+ },
+ {
+  "text": "Ia mengambil lebih",
+  "s": 32.931,
+  "e": 33.746
+ },
+ {
+  "text": "dari tiga ribu",
+  "s": 33.746,
+  "e": 34.561
+ },
+ {
+  "text": "mark dari peti",
+  "s": 34.561,
+  "e": 35.239
+ },
+ {
+  "text": "uang,",
+  "s": 35.239,
+  "e": 35.518
+ },
+ {
+  "text": "dan menandatangani tanda",
+  "s": 35.518,
+  "e": 36.664
+ },
+ {
+  "text": "terima dengan nama",
+  "s": 36.664,
+  "e": 37.556
+ },
+ {
+  "text": "sipir penjaranya.",
+  "s": 37.556,
+  "e": 38.557
+ },
+ {
+  "text": "Wali kota dikirim",
+  "s": 38.557,
+  "e": 39.434
+ },
+ {
+  "text": "ke Berlin.",
+  "s": 39.434,
+  "e": 40.047
+ },
+ {
+  "text": "Para prajurit disuruh",
+  "s": 40.047,
+  "e": 41.043
+ },
+ {
+  "text": "tetap berjaga,",
+  "s": 41.043,
+  "e": 41.808
+ },
+ {
+  "text": "dan Voigt pergi",
+  "s": 41.808,
+  "e": 42.551
+ },
+ {
+  "text": "begitu saja.",
+  "s": 42.551,
+  "e": 43.387
+ },
+ {
+  "text": "Dan kantor paspor",
+  "s": 43.387,
+  "e": 44.212
+ },
+ {
+  "text": "ternyata ada di",
+  "s": 44.212,
+  "e": 45.201
+ },
+ {
+  "text": "ujung lain kota.",
+  "s": 45.201,
+  "e": 46.263
+ },
+ {
+  "text": "Sepuluh hari kemudian",
+  "s": 46.263,
+  "e": 47.327
+ },
+ {
+  "text": "ia tertangkap.",
+  "s": 47.327,
+  "e": 48.096
+ },
+ {
+  "text": "Tapi kisahnya menyebar",
+  "s": 48.096,
+  "e": 49.163
+ },
+ {
+  "text": "ke seluruh dunia,",
+  "s": 49.163,
+  "e": 50.105
+ },
+ {
+  "text": "dan Kaisar konon",
+  "s": 50.105,
+  "e": 51.167
+ },
+ {
+  "text": "tertawa.",
+  "s": 51.167,
+  "e": 52.041
+ },
+ {
+  "text": "Tidak ada yang",
+  "s": 52.041,
+  "e": 52.672
+ },
+ {
+  "text": "bertanya siapa dia.",
+  "s": 52.672,
+  "e": 53.667
+ },
+ {
+  "text": "Di Prusia,",
+  "s": 53.667,
+  "e": 54.363
+ },
+ {
+  "text": "seragam kapten sudah",
+  "s": 54.363,
+  "e": 55.265
+ },
+ {
+  "text": "cukup sebagai bukti.",
+  "s": 55.265,
+  "e": 56.404
+ },
+ {
+  "text": "Ia dibebaskan lebih",
+  "s": 56.404,
+  "e": 57.373
+ },
+ {
+  "text": "awal,",
+  "s": 57.373,
+  "e": 57.792
+ },
+ {
+  "text": "dan sering berfoto",
+  "s": 57.792,
+  "e": 58.509
+ },
+ {
+  "text": "memakai seragam itu.",
+  "s": 58.509,
+  "e": 59.702
+ },
+ {
+  "text": "Dan sekarang,",
+  "s": 59.702,
+  "e": 60.458
+ },
+ {
+  "text": "patung perunggunya berdiri",
+  "s": 60.458,
+  "e": 61.809
+ },
+ {
+  "text": "menjaga balai kota",
+  "s": 61.809,
+  "e": 62.86
+ },
+ {
+  "text": "yang ia rampok.",
+  "s": 62.86,
+  "e": 63.46
+ }
+]

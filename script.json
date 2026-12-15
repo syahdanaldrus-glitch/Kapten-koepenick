@@ -1,0 +1,61 @@
+{
+ "title": "Tukang Sepatu yang Merampok Balai Kota",
+ "lang": "id",
+ "voice": "am_liam+am_puck",
+ "speed": 1.22,
+ "pause": 0.08,
+ "note": "VO Indonesia: direkam sendiri oleh user. Timing dari Whisper multibahasa (language=id). Teks ini dipakai untuk caption.",
+ "lines": [
+  {
+   "text": "Tahun 1906, seorang tukang sepatu miskin merampok balai kota, dibantu sepuluh tentara sungguhan."
+  },
+  {
+   "text": "Begini, namanya Wilhelm Voigt. Ia baru keluar penjara, dan tidak bisa mendapatkan paspor."
+  },
+  {
+   "text": "Jadi ia membeli seragam kapten bekas, sepotong demi sepotong."
+  },
+  {
+   "text": "Lalu ia memakainya dan berdiri di depan barak tentara."
+  },
+  {
+   "text": "Empat prajurit lewat. Ia membentak satu perintah, dan mereka mengikutinya."
+  },
+  {
+   "text": "Di lapangan tembak, ia menambah enam prajurit lagi. Lalu semuanya naik kereta ke Köpenick."
+  },
+  {
+   "text": "Di sana ia memasuki balai kota, memasang penjaga di setiap pintu, dan menangkap wali kota."
+  },
+  {
+   "text": "Mana surat perintah penangkapannya?",
+   "voice": "bm_george",
+   "speed": 1.1,
+   "who": "mayor"
+  },
+  {
+   "text": "Voigt menunjuk para prajuritnya. Itulah surat perintahnya."
+  },
+  {
+   "text": "Ia mengambil lebih dari tiga ribu mark dari peti uang, dan menandatangani tanda terima dengan nama sipir penjaranya."
+  },
+  {
+   "text": "Wali kota dikirim ke Berlin. Para prajurit disuruh tetap berjaga, dan Voigt pergi begitu saja."
+  },
+  {
+   "text": "Dan kantor paspor ternyata ada di ujung lain kota."
+  },
+  {
+   "text": "Sepuluh hari kemudian ia tertangkap. Tapi kisahnya menyebar ke seluruh dunia, dan Kaisar konon tertawa."
+  },
+  {
+   "text": "Tidak ada yang bertanya siapa dia. Di Prusia, seragam kapten sudah cukup sebagai bukti."
+  },
+  {
+   "text": "Ia dibebaskan lebih awal, dan sering berfoto memakai seragam itu."
+  },
+  {
+   "text": "Dan sekarang, patung perunggunya berdiri menjaga balai kota yang ia rampok."
+  }
+ ]
+}
